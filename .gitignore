@@ -1,0 +1,30 @@
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+ENV/
+
+# Node dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
