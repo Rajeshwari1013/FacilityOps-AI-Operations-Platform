@@ -1,14 +1,14 @@
-
 # 🏢 Agentic FacilityOps AI Platform
 
 ### AI-Powered Building Operations & Facility Intelligence System
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/Vite-Build_Tool-646CFF?logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-F59E0B?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-34495E?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-252525?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 <p align="center">
@@ -55,6 +55,7 @@ The platform combines operational monitoring, predictive analytics, rule-based a
 - Manage lighting schedules
 - Generate energy-saving recommendations
 - Provide a seven-day demand trend estimate
+- Import energy readings through CSV uploads
 
 ### 🔧 2. Maintenance Agent
 
@@ -73,6 +74,7 @@ The platform combines operational monitoring, predictive analytics, rule-based a
 - Seven-day occupancy forecasts
 - Workspace allocation recommendations
 - Access-event audit workflow and visitor movement history
+- Occupancy data import through CSV uploads
 
 ### 🔒 4. Security Agent
 
