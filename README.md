@@ -1,56 +1,109 @@
-# Agentic FacilityOps AI Platform — Milestones 1–8
 
-A single integrated FacilityOps demo application built with **React + Vite**, **FastAPI**, **SQLite**, **Axios**, **Recharts**, and **Lucide React**. It combines energy, maintenance, occupancy, security, cost optimization, facility intelligence, dashboards, and alert/automation workflows.
+# 🏢 Agentic FacilityOps AI Platform
 
-**Demo/integration boundary:** sensor readings, CCTV detections, occupancy readings, vendor/budget data, and external notifications are simulated or seeded sample data. No physical IoT devices, badge readers, CCTV streams, email/SMS gateways, Microsoft Teams, or Slack workspaces are connected. Forecasts, anomaly rules, facility-health scores, and ROI values are explainable demo heuristics—not validated production AI models.
+### AI-Powered Building Operations & Facility Intelligence System
 
-## Modules
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-Build_Tool-646CFF?logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white" alt="SQLite"/>
+</p>
 
-### 1. Energy Agent
+<p align="center">
+  <b>An intelligent facility operations platform that brings multiple AI-inspired agents together to monitor, analyze and optimize building operations.</b>
+</p>
+
+---
+
+## 📌 Project Overview
+
+Large facilities such as corporate offices, IT parks, universities and hospitals generate significant operational data from utility meters, HVAC systems, access-control systems, maintenance logs and occupancy monitoring.
+
+Facility managers often face challenges such as:
+
+- Rising energy and operational costs
+- Delayed equipment maintenance
+- Inefficient space utilization
+- Security incidents
+- Limited operational visibility
+
+**FacilityOps AI Platform** is designed to address these challenges through a centralized, multi-agent facility management application.
+
+The platform combines operational monitoring, predictive analytics, rule-based anomaly detection, recommendations and cross-agent intelligence to support better facility management decisions.
+
+## ✨ Key Features
+
+- 🤖 Multi-agent facility operations management
+- ⚡ Energy and utility consumption monitoring
+- 🔧 Equipment health and maintenance tracking
+- 👥 Occupancy and space utilization analytics
+- 🔒 Security event and access monitoring
+- 💰 Operational cost and vendor optimization
+- 📊 Executive dashboards and facility intelligence
+- 🚨 Alerts, notifications and escalation workflows
+- 📈 Forecasts and operational recommendations
+
+## 🧩 Platform Modules
+
+### ⚡ 1. Energy Agent
+
 - Monitor electricity, water and gas usage by zone
 - Detect unusually high energy readings
 - Analyze HVAC efficiency
-- Manage and optimize lighting schedules
+- Manage lighting schedules
 - Generate energy-saving recommendations
 - Provide a seven-day demand trend estimate
 
-### 2. Maintenance Agent
-- Equipment registry and lifecycle fields
+### 🔧 2. Maintenance Agent
+
+- Equipment registry and lifecycle tracking
 - Simulated temperature, vibration, load and runtime telemetry
-- Rule-based equipment health score and abnormal behavior alerts
-- Preventive maintenance schedule
-- Create, assign and update maintenance work orders
+- Equipment health scores and abnormal behavior alerts
+- Preventive maintenance scheduling
+- Maintenance work-order creation and updates
 
-### 3. Occupancy Agent
-- Room/building occupancy monitoring and utilization analytics
-- Floor and room heatmap, overcrowding alerts and seven-day building-level occupancy forecast
-- Workspace allocation recommendations based on current available capacity
-- Access-event audit workflow with granted/denied decisions
-- Denied access creates an occupancy security alert
-- Visitor movement history includes visitor labels (case-insensitive) and VIS- badge references
-- Occupancy API router and database initialization are registered once during backend startup
+### 👥 3. Occupancy Agent
 
-### 4. Security Agent
-- Access-control event logging and unauthorized access alerts
-- Simulated CCTV event classification (motion, tailgating, loitering, restricted-zone presence, unattended object)
-- Visitor/person movement history
-- Security alert queue and incident investigation with assignment, notes and status
+- Room and building occupancy monitoring
+- Space utilization analytics
+- Floor and room heatmaps
+- Overcrowding alerts
+- Seven-day occupancy forecasts
+- Workspace allocation recommendations
+- Access-event audit workflow and visitor movement history
 
-### 5. Cost Optimization Agent
-- Operational expense register and category tracking
-- Monthly budgets and budget compliance calculations
-- Vendor register, service, monthly cost, rating and active status
-- Cost-saving recommendations and resource-allocation suggestions
-- Illustrative annual savings and ROI report
+### 🔒 4. Security Agent
 
-### 6. Facility Analytics & Intelligence Engine
-- Cross-agent facility overview and facility-health score
-- Aggregate energy, maintenance, occupancy, security and cost signals
-- Rule-based anomaly queue
+- Access-control event logging
+- Unauthorized access alerts
+- Simulated CCTV event classification
+- Visitor and person movement history
+- Security alert management
+- Incident investigation and status tracking
+
+### 💰 5. Cost Optimization Agent
+
+- Operational expense tracking
+- Category-wise expenditure analysis
+- Monthly budget monitoring
+- Vendor management
+- Cost-saving recommendations
+- Resource allocation suggestions
+- Illustrative ROI and annual savings reports
+
+### 🧠 6. Facility Analytics & Intelligence Engine
+
+- Cross-agent facility overview
+- Facility health score
+- Aggregated operational anomalies
 - Seven-day energy demand projection
-- Decision-support recommendations
+- Cross-agent recommendations
+- Decision-support insights
 
-### 7. Dashboard & Reporting Module
+### 📊 7. Dashboard & Reporting Module
+
 - Energy dashboard
 - Maintenance dashboard
 - Occupancy dashboard
@@ -58,98 +111,232 @@ A single integrated FacilityOps demo application built with **React + Vite**, **
 - Cost optimization dashboard
 - Executive facility analytics dashboard
 
-### 8. Alert & Automation Module
+### 🚨 8. Alert & Automation Module
+
 - Cross-agent anomaly queue
-- Notification outbox with Email, SMS, Teams, Slack and in-app channel labels
-- Escalation logging for security incidents
-- Demo maintenance work-order creation endpoint
-- External notifications are queued as simulated; no external delivery is performed
+- Notification outbox
+- Email, SMS, Teams, Slack and in-app channel labels
+- Security incident escalation logging
+- Demo maintenance work-order creation
 
-## Run on Windows
+## 🛠️ Technology Stack
 
-### Backend
+| Layer | Technologies |
+|---|---|
+| Frontend | React, Vite, JavaScript |
+| UI & Charts | CSS, Lucide React, Recharts |
+| API Communication | Axios, REST APIs |
+| Backend | Python, FastAPI |
+| Database | SQLite |
+| Testing | Pytest |
+| Version Control | Git, GitHub |
+| CI | GitHub Actions |
+
+## 📁 Project Structure
+
+```text
+Agentic_FacilityOps_AI_Platform/
+│
+├── .github/
+│   └── workflows/
+│       └── quality-checks.yml
+│
+├── backend/
+│   ├── app/
+│   │   ├── automation.py
+│   │   ├── cost.py
+│   │   ├── db.py
+│   │   ├── intelligence.py
+│   │   ├── main.py
+│   │   ├── occupancy.py
+│   │   ├── security.py
+│   │   └── simulator.py
+│   │
+│   ├── tests/
+│   │   └── test_api.py
+│   ├── requirements.txt
+│   └── requirements-dev.txt
+│
+├── frontend/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── Occupancy.jsx
+│   │   ├── OperationsHub.jsx
+│   │   ├── Security.jsx
+│   │   ├── main.jsx
+│   │   └── styles.css
+│   │
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+│
+├── .gitignore
+├── LICENSE
+└── README.md
+```
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Install the following before running the project:
+
+- Python 3.13 or compatible Python version
+- Node.js and npm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Rajeshwari1013/FacilityOps-AI-Operations-Platform.git
+cd FacilityOps-AI-Operations-Platform
+```
+
+### 2. Start the Backend
+
+Open a terminal:
 
 ```powershell
 cd backend
+
 python -m venv .venv
-.\venv\Scripts\Activate.ps1    
+
+.\.venv\Scripts\Activate.ps1
+
 python -m pip install -r requirements.txt
+
 python -m uvicorn app.main:app --reload --port 8000
 ```
 
-API docs: `http://127.0.0.1:8000/docs`
+Backend API:
 
-Optional backend configuration: copy `backend/.env.example` as a reference and set `FACILITYOPS_CORS_ORIGINS` / `FACILITYOPS_DB_PATH` in your shell or deployment environment. The API defaults to local Vite origins and a SQLite file under `backend/`.
+`http://127.0.0.1:8000`
 
-### Frontend
+Interactive API documentation:
 
-Open a second terminal:
+`http://127.0.0.1:8000/docs`
+
+### 3. Start the Frontend
+
+Open a second terminal from the project root:
 
 ```powershell
 cd frontend
+
 npm install
+
 npm run dev
 ```
 
-Open the Vite URL shown in the terminal (normally `http://localhost:5173`).
+Open the Vite URL shown in the terminal, normally:
 
-Optional frontend configuration: copy `frontend/.env.example` to `frontend/.env` and set `VITE_API_BASE_URL` to the backend origin. Do not commit local `.env` files.
+`http://localhost:5173`
 
-## API groups
+### ⚙️ Environment Configuration
 
-- `/api/energy/*`
-- `/api/maintenance/*`
-- `/api/occupancy/*`
-- `/api/security/*`
-- `/api/cost/*`
-- `/api/intelligence/*`
-- `/api/automation/*`
+Backend and frontend example environment files are provided:
 
-Important new endpoints:
+- `backend/.env.example`
+- `frontend/.env.example`
+
+Use these as references for local configuration. Do not commit actual `.env` files or secrets.
+
+## 🔌 API Groups
+
+| API Route | Module |
+|---|---|
+| `/api/energy/*` | Energy Agent |
+| `/api/maintenance/*` | Maintenance Agent |
+| `/api/occupancy/*` | Occupancy Agent |
+| `/api/security/*` | Security Agent |
+| `/api/cost/*` | Cost Optimization |
+| `/api/intelligence/*` | Facility Intelligence |
+| `/api/automation/*` | Alerts & Automation |
+
+### Important API Endpoints
 
 | Method | Endpoint | Purpose |
 |---|---|---|
-| GET | `/api/occupancy/visitor-movements` | Visitor movement audit history |
-| GET/POST | `/api/cost/expenses` | List and record operational expenses |
-| GET/POST | `/api/cost/budgets` | Review and save monthly budgets |
-| GET/POST | `/api/cost/vendors` | Vendor register |
-| PATCH | `/api/cost/vendors/{vendor_id}` | Update vendor active state and cost |
+| GET | `/api/occupancy/visitor-movements` | Visitor movement history |
+| GET/POST | `/api/cost/expenses` | Operational expenses |
+| GET/POST | `/api/cost/budgets` | Monthly budgets |
+| GET/POST | `/api/cost/vendors` | Vendor management |
 | GET | `/api/cost/recommendations` | Cost-saving recommendations |
 | GET | `/api/cost/roi` | Illustrative ROI estimate |
-| GET | `/api/intelligence/overview` | Cross-agent facility overview and health score |
-| GET | `/api/intelligence/anomalies` | Aggregated anomaly list |
-| GET | `/api/intelligence/forecasts` | Seven-day energy trend projection |
+| GET | `/api/intelligence/overview` | Facility overview |
+| GET | `/api/intelligence/anomalies` | Aggregated anomalies |
+| GET | `/api/intelligence/forecasts` | Energy trend projection |
 | GET | `/api/intelligence/recommendations` | Cross-agent recommendations |
 | GET/POST | `/api/automation/notifications` | Notification outbox |
-| POST | `/api/automation/escalate` | Log security incident escalation |
+| POST | `/api/automation/escalate` | Record incident escalation |
 | GET | `/api/automation/escalations` | Escalation history |
-| POST | `/api/automation/maintenance-ticket/{asset_id}` | Create a demo maintenance work order |
+| POST | `/api/automation/maintenance-ticket/{asset_id}` | Demo maintenance work order |
 
-## Quality checks
+## 🧪 Quality Checks
 
-Backend API tests (from `backend/`):
+### Backend Tests
 
-```powershell
+Run from the `backend/` directory:
+
+```bash
 python -m pip install -r requirements-dev.txt
 python -m pytest -q
 ```
 
-Frontend production build (from `frontend/`):
+### Frontend Production Build
 
-```powershell
+Run from the `frontend/` directory:
+
+```bash
 npm install
 npm run build
 ```
 
-GitHub Actions runs the backend tests and frontend build for pushes and pull requests to `main`. The CI workflow is a repeatable check; a green run should be obtained on GitHub before describing the repository as build-verified.
+### GitHub Actions
 
-## Data and security notes
+The repository includes a GitHub Actions workflow that runs backend tests and the frontend production build for pushes and pull requests to `main`.
 
-- SQLite database is created at `backend/app/energy_facility.db` on first backend startup.
-- Seeded data is for demonstration; do not interpret it as live facility measurements.
-- The demo currently has permissive development CORS and no user authentication/RBAC. Do not expose it publicly without adding authentication, authorization, input/audit hardening, secrets management, and production CORS settings.
-- ROI recommendations and facility health score are illustrative heuristics. Validate costs, budgets, vendor contracts, and operational assumptions before making real decisions.
+Check the **Actions** tab to review workflow results.
 
-## Demo and production boundaries
+## ⚠️ Demo & Production Limitations
 
-Occupancy readings and access events are simulated/manual records. This module does not connect to physical occupancy sensors, badge readers, door controllers, or CCTV. Forecasts use a transparent moving-average trend and should not be treated as a validated predictive model.
+This repository currently represents a demonstration application.
+
+- Sensor readings and equipment telemetry are simulated or seeded sample data.
+- Occupancy readings and access events are simulated or manually recorded.
+- CCTV event classifications are simulated; no live CCTV stream is connected.
+- No physical IoT devices, badge readers or door controllers are connected.
+- Email, SMS, Microsoft Teams and Slack notifications are simulated; no external messages are delivered.
+- Forecasts, anomaly rules, facility health scores and ROI values use explainable demo heuristics. They are not validated production AI models.
+- The application currently has no production authentication or role-based access control.
+- Development CORS settings and local SQLite storage must be reviewed before deployment.
+
+**Before production deployment:** implement authentication and authorization, secure secret management, production CORS settings, audit controls, validated integrations, monitoring and deployment hardening.
+
+## 🔮 Future Enhancements
+
+- Live IoT sensor integrations
+- Real-time building management system connectivity
+- Production-grade predictive maintenance models
+- Automated email and SMS notifications
+- Microsoft Teams and Slack integrations
+- Role-based access control
+- Cloud database and deployment
+- Advanced AI-powered facility recommendations
+
+## 👩‍💻 Author
+
+**Rajeshwari Handge**
+
+GitHub: [@Rajeshwari1013](https://github.com/Rajeshwari1013)
+
+## 📄 License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
+
+<p align="center">
+  🏢 <b>FacilityOps AI Platform</b><br/>
+  <i>Smarter Facilities. Better Operations. Intelligent Decisions.</i>
+</p>
